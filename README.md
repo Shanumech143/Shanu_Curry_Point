@@ -2,13 +2,7 @@
 
 A modern and responsive food ordering web application built using **HTML5, CSS3, and JavaScript**.
 
-Shanu Curry Point allows users to explore food items, manage their cart, adjust item quantities, and place orders through a simple and user-friendly interface.
-
-## 🌐 Live Demo
-
-> Add your deployed project link here.
-
-**Live Website:** `https://your-live-demo-link.com`
+Shanu Curry Point allows users to explore food items, manage their cart, adjust item quantities, and place orders through a simple and user-friendly interface
 
 ## 📌 Project Overview
 
